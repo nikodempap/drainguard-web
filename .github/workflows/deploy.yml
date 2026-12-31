@@ -23,8 +23,8 @@ jobs:
     steps:
       - name: Download the DRAIN GUARD web build zip
         run: |
-          curl -fsSL --retry 3 -o web.zip https://files.catbox.moe/h845nz.zip
-          echo "758d3a5f300594f4b32163a749600656  web.zip" | md5sum -c -
+          curl -fsSL --retry 3 -o web.zip https://litter.catbox.moe/tq51ok.zip
+          echo "1853884b0aad8724cbf098ca84c7f8c8  web.zip" | md5sum -c -
           mkdir -p _site
           unzip -q web.zip -d _site
           ls -la _site
